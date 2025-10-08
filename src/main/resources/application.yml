@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: constraint-key-handling
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: PrajjwalB4@
+    hikari:
+      connection-timeout: 20000
+      maximumPoolSize: 5
+  jpa:
+    hibernate:
+      ddl-auto: none
